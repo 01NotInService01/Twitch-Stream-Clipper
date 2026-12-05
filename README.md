@@ -8,3 +8,6 @@ Two Python scripts:
 Needs: Python, ffmpeg (via imageio-ffmpeg), a Twitch developer app and a user token.
 
 Not affiliated with Twitch. Clips belong to the streamers: ask permission and credit them.
+
+
+THE GUIDE IS ATTACHED TO THE FILES. 
