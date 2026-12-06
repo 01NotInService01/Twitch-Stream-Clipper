@@ -1,0 +1,17 @@
+# generated while running
+clips.log
+processed.txt
+hook_history.txt
+clips_raw/
+clips_vertical/
+clip_context/
+sfx/
+
+# never commit secrets
+.env
+*.token
+
+# python
+__pycache__/
+*.pyc
+.venv/
